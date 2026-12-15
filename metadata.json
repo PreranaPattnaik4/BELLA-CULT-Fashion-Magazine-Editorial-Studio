@@ -1,0 +1,6 @@
+{
+  "name": "BELLA CULT — Fashion Magazine & Editorial Studio",
+  "description": "Beauty Beyond Trends. Contemporary fashion publishing, luxury editorial design, digital magazine flipbook, and signature model Erica Rose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
